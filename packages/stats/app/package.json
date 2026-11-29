@@ -7,7 +7,7 @@
   "license": "MIT",
   "scripts": {
     "typecheck": "tsgo --noEmit",
-    "dev": "vite dev --host 0.0.0.0",
+    "dev": "vite dev --host 127.0.0.1",
     "build": "vite build",
     "start": "vite start"
   },

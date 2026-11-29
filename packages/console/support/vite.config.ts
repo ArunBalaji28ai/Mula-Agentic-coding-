@@ -14,7 +14,7 @@ export default defineConfig({
     }),
   ],
   server: {
-    allowedHosts: true,
+    host: "127.0.0.1",
   },
   build: {
     rollupOptions: {

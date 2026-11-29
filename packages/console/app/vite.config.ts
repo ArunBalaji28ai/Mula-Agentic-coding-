@@ -16,7 +16,7 @@ export default defineConfig({
     }),
   ],
   server: {
-    allowedHosts: true,
+    host: "127.0.0.1",
     port: 3001,
   },
   build: {
